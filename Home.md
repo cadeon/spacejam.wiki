@@ -1,1 +1,1 @@
-Welcome to the spacejam wiki!
+Migrating hub.liquidgenius.io content to here. 
